@@ -1,0 +1,4 @@
+Scratchpad: Coming Soon
+
+A good feature starts with a clear problem, not a long list of features.
+Keep the first version small enough to learn from.

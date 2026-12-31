@@ -1,0 +1,5 @@
+Future skill ideas
+
+- Turn a bug report into a reproducible checklist.
+- Draft acceptance criteria from a short feature request.
+- Summarize a project decision in plain language.

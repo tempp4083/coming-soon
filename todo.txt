@@ -1,0 +1,5 @@
+Starter tasks
+
+[ ] Try the skill with a vague product idea.
+[ ] Add an example conversation.
+[ ] Adjust the instructions to fit your project.
